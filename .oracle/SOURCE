@@ -1,0 +1,4 @@
+upstream: https://github.com/yeoman/generator
+commit: 615819fd6982212a51651d4df914cf768dc7227a
+license: BSD-2-Clause
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
